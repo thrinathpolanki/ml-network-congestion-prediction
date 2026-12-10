@@ -16,7 +16,6 @@ class ApiError(Exception):
         super().__init__(message)
         self.status, self.code, self.message, self.details = status, code, message, details
 
-
 def _body(request: Request, status: int, code: str, message: str, details=None) -> JSONResponse:
     state = getattr(request.app.state, "ncp", None)
     if state is not None:
