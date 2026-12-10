@@ -5,7 +5,6 @@
 project:
   name: ai-network-congestion-prediction
   seed: 42
-
 paths:
   raw_dir: data/raw
   processed_dir: data/processed
