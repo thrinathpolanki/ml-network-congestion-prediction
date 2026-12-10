@@ -12,7 +12,6 @@ from src.prediction.predictor import ModelConfigError
 
 logger = logging.getLogger("api.errors")
 
-
 class ApiError(Exception):
     def __init__(self, status: int, code: str, message: str, details=None):
         super().__init__(message)
