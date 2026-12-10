@@ -12,7 +12,6 @@ import pandas as pd
 from src.alerts.service import AlertService
 from src.prediction.predictor import CongestionPredictor
 
-
 class ReadingsStore:
     """Per-site rolling buffer of recent readings (de-duplicated by timestamp, newest wins)."""
 
