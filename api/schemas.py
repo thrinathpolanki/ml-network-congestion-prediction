@@ -28,7 +28,6 @@ def _metric_fields() -> dict[str, Any]:
                                        allow_inf_nan=False, description=f"{m} (valid range {VALID_RANGES[m]})"))
             for m in RAW_METRICS}
 
-
 def _check_location(self):
     """If latitude, longitude and the combined 'lat,lon' string are all given they must agree."""
     if self.location is not None and self.latitude is not None and self.longitude is not None:
