@@ -37,7 +37,6 @@ def _check_location(self):
             raise ValueError("location must equal 'latitude,longitude' (6 decimals)")
     return self
 
-
 Reading = create_model(
     "Reading",
     __config__=ConfigDict(extra="forbid", json_schema_extra={"example": READING_EXAMPLE}),
