@@ -1,7 +1,3 @@
-# =============================================================================
-# Central configuration. Override any value with an environment variable:
-#   NCP_<SECTION>__<KEY>=value   e.g.  NCP_PREDICTION__HORIZON_MINUTES=60
-# =============================================================================
 project:
   name: ai-network-congestion-prediction
   seed: 42
