@@ -90,7 +90,6 @@ class PredictionLog:
         with self._lock:
             return list(self._d.get(site, []))[-limit:]
 
-
 class Metrics:
     """Small thread-safe metrics registry (counters + request latency), JSON or Prometheus text."""
 
