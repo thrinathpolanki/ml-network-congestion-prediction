@@ -12,7 +12,6 @@ from typing import Any, Literal, Optional
 from pydantic import BaseModel, ConfigDict, Field, create_model, model_validator
 
 from src.data.schema import RAW_METRICS, VALID_RANGES
-
 SEVERITY = Literal["INFO", "WARNING", "HIGH", "CRITICAL"]
 RISK = Literal["LOW", "MEDIUM", "HIGH", "CRITICAL"]
 STATE = Literal["NORMAL", "WARNING", "CONGESTED", "CRITICAL"]
