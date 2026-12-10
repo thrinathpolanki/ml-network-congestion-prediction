@@ -5,7 +5,6 @@ data contract used by the ML pipeline: same 14 KPIs, same physical ranges. A KPI
 sensor value is handled downstream); a present value outside its physical range is rejected with a 422.
 """
 from __future__ import annotations
-
 from datetime import datetime
 from typing import Any, Literal, Optional
 
