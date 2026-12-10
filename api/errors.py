@@ -9,7 +9,6 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from src.features.engineering import InsufficientHistoryError
 from src.prediction.predictor import ModelConfigError
-
 logger = logging.getLogger("api.errors")
 
 class ApiError(Exception):
