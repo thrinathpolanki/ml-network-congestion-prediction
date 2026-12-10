@@ -107,7 +107,6 @@ class Metrics:
         self.inc("requests_total", method=method, route=route, status=str(status))
         with self._lock:
             self._lat.append(ms)
-
     def snapshot(self) -> dict:
         with self._lock:
             c, lat = dict(self._c), list(self._lat)
