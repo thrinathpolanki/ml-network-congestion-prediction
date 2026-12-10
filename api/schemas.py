@@ -24,7 +24,6 @@ READING_EXAMPLE = {
     "jitter_ms": 12.5, "signal_quality_sinr_db": 11.2, "cpu_utilization_pct": 88.0, "dropped_call_rate_pct": 1.4,
     "handover_failure_rate_pct": 1.1, "retransmission_rate_pct": 6.2}
 
-
 def _metric_fields() -> dict[str, Any]:
     return {m: (Optional[float], Field(default=None, ge=VALID_RANGES[m][0], le=VALID_RANGES[m][1],
                                        allow_inf_nan=False, description=f"{m} (valid range {VALID_RANGES[m]})"))
