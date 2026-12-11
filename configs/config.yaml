@@ -16,7 +16,7 @@ logging:
   backup_count: 3
 
 data:
-  sampling_freq: "5min"                 # pandas offset alias
+  sampling_freq: "5min"            
   raw_filename: synthetic_network_traffic.csv
   data_source_label: synthetic         
 
