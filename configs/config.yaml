@@ -31,7 +31,7 @@ generator:
   noise:
     autocorr_minutes: 45                # time constant of AR(1) demand noise
     demand_sigma: 0.09                  # stationary std of log-demand noise
-    daily_sigma: 0.07                   # day-to-day level variation
+    daily_sigma: 0.07                   
   events:
     spike_rate_per_day: 0.6            # short sudden surges (per site)
     spike_duration_minutes: [10, 45]
