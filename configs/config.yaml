@@ -42,7 +42,7 @@ generator:
   data_quality:
     inject_issues: true                 # create dirty data for the cleaning phase
     anomaly_rate: 0.002                 # sensor/collector glitches (per row)
-    missing_value_rate: 0.004           # per metric cell
+    missing_value_rate: 0.004          
     duplicate_row_rate: 0.001
     invalid_value_rate: 0.0005          # impossible values (negative, >100 %)
     missing_row_rate: 0.002             # dropped timestamps (gaps)
