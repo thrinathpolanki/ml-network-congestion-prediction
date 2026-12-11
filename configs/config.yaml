@@ -21,7 +21,7 @@ data:
   data_source_label: synthetic          # written into every generated row
 
 prediction:
-  horizon_minutes: 30                   # model predicts the state at t + horizon
+  horizon_minutes: 30                  
 
 generator:
   n_sites: 20
