@@ -27,7 +27,7 @@ generator:
   n_sites: 20
   start: "2026-01-01"
   end: "2026-03-02"                     # exclusive
-  congestion_intensity: 1.0             # >1 = busier network, <1 = quieter
+  congestion_intensity: 1.0           
   noise:
     autocorr_minutes: 45                # time constant of AR(1) demand noise
     demand_sigma: 0.09                
