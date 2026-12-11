@@ -18,7 +18,7 @@ logging:
 data:
   sampling_freq: "5min"                 # pandas offset alias
   raw_filename: synthetic_network_traffic.csv
-  data_source_label: synthetic          # written into every generated row
+  data_source_label: synthetic         
 
 prediction:
   horizon_minutes: 30                  
