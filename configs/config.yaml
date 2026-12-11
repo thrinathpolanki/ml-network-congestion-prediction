@@ -22,7 +22,7 @@ data:
 
 prediction:
   horizon_minutes: 30                   # model predicts the state at t + horizon
---------------------------------------------
+
 generator:
   n_sites: 20
   start: "2026-01-01"
