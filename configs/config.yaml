@@ -36,7 +36,7 @@ generator:
     spike_rate_per_day: 0.6            # short sudden surges (per site)
     spike_duration_minutes: [10, 45]
     spike_magnitude: [1.25, 1.9]        # multiplier on offered load
-    sustained_rate_per_day: 0.15        # long high-utilisation episodes
+    sustained_rate_per_day: 0.15       
     sustained_duration_minutes: [120, 360]
     sustained_magnitude: [1.15, 1.4]
   data_quality:
