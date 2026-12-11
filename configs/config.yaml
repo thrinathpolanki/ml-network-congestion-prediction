@@ -62,9 +62,7 @@ generator:
     rural:
       {share: 0.15, profile: residential, capacity_mbps: 200,  users_at_capacity: 90,  peak_load: 0.60, base_latency_ms: 40, sinr_db: 9}
 
-# -----------------------------------------------------------------------------
-# Small committed sample dataset (scripts/make_sample_data.py): every cell, perfect 5-minute grid
-# -----------------------------------------------------------------------------
+
 sample:
   n_sites: 20
   start: "2026-02-24"                   # Tuesday
