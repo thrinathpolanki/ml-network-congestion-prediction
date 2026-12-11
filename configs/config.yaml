@@ -46,7 +46,7 @@ generator:
     duplicate_row_rate: 0.001
     invalid_value_rate: 0.0005          # impossible values (negative, >100 %)
     missing_row_rate: 0.002             # dropped timestamps (gaps)
-  location:                             # cells are placed around this centre (change to your own city)
+  location:                        
     center_lat: 16.343976
     center_lon: 80.524684
     radius_km: {urban_core: 1.5, business_district: 2.5, urban_residential: 5.0, suburban: 10.0, rural: 18.0}
