@@ -69,14 +69,7 @@ sample:
   end: "2026-02-26"                     # exclusive -> 2 full days (Tue + Wed)
   filename: sample_network_traffic.csv
 
-# -----------------------------------------------------------------------------
-# Congestion definition
-# Each indicator is mapped to a 0..1 sub-score:  clip((x - good) / (bad - good), 0, 1)
-#   x <= good -> 0 (healthy)   x >= bad -> 1 (severely degraded)
-# If good > bad the indicator is "lower is worse" (e.g. throughput per user).
-# score = (1 - max_blend) * weighted_mean(sub-scores) + max_blend * max(sub-scores)
-# The max term makes sure one severely degraded KPI cannot be averaged away.
-# -----------------------------------------------------------------------------
+
 labeling:
   max_blend: 0.30
   indicators:
