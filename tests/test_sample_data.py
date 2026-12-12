@@ -16,7 +16,6 @@ def test_sample_passes_every_self_check(cfg, sample):
     failed = {k: d for k, (ok, d) in validate_sample(sample, cfg).items() if not ok}
     assert failed == {}
 
-
 def test_sample_is_20_cells_on_a_perfect_5_minute_grid(cfg, sample):
     assert sample["site_id"].nunique() == 20
     per_cell = sample.groupby("site_id").size()
