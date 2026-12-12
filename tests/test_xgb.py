@@ -9,7 +9,6 @@ from src.features.dataset import build_dataset
 from src.models.evaluate import calibration_table
 from src.models.xgb_model import XGBCongestionModel, sample_weights, select_threshold
 
-
 @pytest.fixture(scope="module")
 def small_cfg(cfg):
     c = copy.deepcopy(cfg)
