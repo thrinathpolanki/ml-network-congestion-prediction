@@ -61,7 +61,6 @@ def test_horizon_label_follows_config(cfg):
 def raw(cfg):
     return generate_dataset(cfg, n_sites=2, start="2026-01-05", end="2026-01-08", seed=2, inject_issues=False)
 
-
 def test_prepare_history_identity_on_clean_regular_data(cfg, raw):
     out = prepare_history(raw.sample(frac=1.0, random_state=0), cfg)       # also order-independent
     pd.testing.assert_frame_equal(out.drop(columns=["data_source"]).reset_index(drop=True),
