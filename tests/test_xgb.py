@@ -33,7 +33,6 @@ def fitted(small_cfg, bundle):
     m.fit_threshold(bundle.val)
     return m
 
-
 def test_sample_weights_balance_classes():
     y = np.array([0] * 90 + [1] * 5 + [2] * 4 + [3] * 1)
     w1, w0, wh = sample_weights(y, 1.0), sample_weights(y, 0.0), sample_weights(y, 0.5)
