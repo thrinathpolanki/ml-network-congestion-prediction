@@ -67,7 +67,6 @@ def test_prepare_history_identity_on_clean_regular_data(cfg, raw):
                                   raw.sort_values(["site_id", "timestamp"]).drop(columns=["data_source"]).reset_index(drop=True),
                                   check_dtype=False)
 
-
 def test_prepare_history_dedupes_sanitizes_and_fills_short_gaps_only(cfg, raw):
     g = raw[raw.site_id == "CELL_001"].reset_index(drop=True)
     dup = pd.concat([g, g.iloc[[10]].assign(latency_ms=999.0)])           # newest duplicate wins
