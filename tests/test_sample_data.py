@@ -8,7 +8,6 @@ from src.data.generator import generate_dataset, site_locations
 from src.data.sample import LOCATION_RE, build_sample, validate_sample
 from src.data.schema import RAW_METRICS, count_invalid_values
 
-
 @pytest.fixture(scope="module")
 def sample(cfg):
     return build_sample(cfg)
