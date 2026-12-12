@@ -26,7 +26,6 @@ def test_sample_is_20_cells_on_a_perfect_5_minute_grid(cfg, sample):
     assert sample.isna().sum().sum() == 0 and not sample.duplicated(["site_id", "timestamp"]).any()
     assert count_invalid_values(sample) == {}
 
-
 def test_location_columns_in_the_requested_format(sample):
     assert {"latitude", "longitude", "location"} <= set(sample.columns)
     assert sample["location"].map(lambda v: bool(LOCATION_RE.match(v))).all()
