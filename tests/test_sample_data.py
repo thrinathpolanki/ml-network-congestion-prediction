@@ -12,7 +12,6 @@ from src.data.schema import RAW_METRICS, count_invalid_values
 def sample(cfg):
     return build_sample(cfg)
 
-
 def test_sample_passes_every_self_check(cfg, sample):
     failed = {k: d for k, (ok, d) in validate_sample(sample, cfg).items() if not ok}
     assert failed == {}
