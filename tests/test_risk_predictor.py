@@ -49,7 +49,6 @@ def test_assessment_fields_and_semantics(cfg):
     with pytest.raises(ValueError):
         r.assess("A", pd.Timestamp("2026-02-01"), 1.2, probs, 2)
 
-
 def test_horizon_label_follows_config(cfg):
     c = copy.deepcopy(cfg); c["prediction"]["horizon_minutes"] = 60
     r = RiskEngine(c, 0.2)
