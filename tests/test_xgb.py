@@ -51,7 +51,6 @@ def test_proba_shapes_and_ranges(fitted, bundle):
     cp = fitted.congestion_probability(bundle.val)
     assert cp.min() >= 0 and cp.max() <= 1
 
-
 def test_model_learns_something_on_validation(fitted, bundle):
     from sklearn.metrics import average_precision_score
     yb = bundle.val["target_state_id"].to_numpy() >= 2
