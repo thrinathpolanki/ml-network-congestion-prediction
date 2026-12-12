@@ -24,7 +24,6 @@ def bundle(cfg):
                          intensity=1.3, inject_issues=False)
     return build_dataset(d, cfg)
 
-
 @pytest.fixture(scope="module")
 def fitted(small_cfg, bundle):
     cols = bundle.builder.feature_columns
