@@ -24,7 +24,6 @@ def test_levels_follow_thresholds_and_are_monotone(cfg):
     ids = r.level_ids(np.linspace(0, 1, 200))
     assert (np.diff(ids) >= 0).all()
 
-
 def test_thresholds_are_configurable_and_validated(cfg):
     c = copy.deepcopy(cfg)
     c["risk"]["levels"] = {"medium": 0.3, "high": 0.5, "critical": 0.9}
