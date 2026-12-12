@@ -57,7 +57,6 @@ def test_horizon_label_follows_config(cfg):
     assert horizon_label(30) == "30_minutes"
 
 
-# ----------------------------- history preparation ------------------------- #
 @pytest.fixture(scope="module")
 def raw(cfg):
     return generate_dataset(cfg, n_sites=2, start="2026-01-05", end="2026-01-08", seed=2, inject_issues=False)
