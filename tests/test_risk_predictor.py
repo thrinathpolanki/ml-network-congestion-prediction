@@ -16,7 +16,6 @@ from src.prediction.predictor import CongestionPredictor, ModelConfigError
 from src.prediction.risk import RISK_LEVELS, RiskEngine, horizon_label
 
 
-# ----------------------------- risk engine --------------------------------- #
 def test_levels_follow_thresholds_and_are_monotone(cfg):
     r = RiskEngine(cfg, model_tau=0.17)
     assert r.thresholds == [0.17, 0.40, 0.70]
