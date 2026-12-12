@@ -18,7 +18,6 @@ def small_cfg(cfg):
     c["xgboost"]["tuning"].update(n_iter=2, train_stride=4)
     return c
 
-
 @pytest.fixture(scope="module")
 def bundle(cfg):
     d = generate_dataset(cfg, n_sites=4, start="2026-01-05", end="2026-01-26", seed=5,
