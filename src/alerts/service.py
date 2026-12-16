@@ -7,7 +7,6 @@ import threading
 from collections import deque
 from pathlib import Path
 from typing import Mapping
-
 from src.alerts.engine import Alert, AlertEngine
 from src.alerts.notifiers import NotifierDispatcher, build_dispatcher
 from src.alerts.store import AlertStore
