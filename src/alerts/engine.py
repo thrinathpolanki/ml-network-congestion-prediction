@@ -6,7 +6,6 @@ from dataclasses import asdict, dataclass, field
 from string import Formatter
 
 import pandas as pd
-
 from src.prediction.risk import RISK_LEVELS, RiskAssessment
 
 logger = logging.getLogger(__name__)
