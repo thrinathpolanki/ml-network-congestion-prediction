@@ -1,4 +1,4 @@
-"""AlertService: engine + store + delivery, behind one thread-safe call."""
+
 from __future__ import annotations
 
 import json
