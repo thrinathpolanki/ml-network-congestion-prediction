@@ -9,7 +9,6 @@ import urllib.request
 from email.message import EmailMessage
 from typing import Callable, Mapping
 from urllib.parse import urlparse
-
 from src.alerts.engine import RANK, SEVERITIES, Alert
 logger = logging.getLogger(__name__)
 class Notifier:
