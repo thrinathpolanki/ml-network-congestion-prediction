@@ -14,7 +14,6 @@ from src.alerts.engine import RANK, SEVERITIES, Alert
 
 logger = logging.getLogger(__name__)
 
-
 class Notifier:
     name = "notifier"
     min_severity = "INFO"
