@@ -9,7 +9,6 @@ from pathlib import Path
 from src.alerts.engine import RANK, Alert
 
 logger = logging.getLogger(__name__)
-
 class AlertStore:
     def __init__(self, max_size: int = 1000, persist_path: str | Path | None = None):
         self._items: deque[Alert] = deque(maxlen=int(max_size))
