@@ -20,7 +20,6 @@ class AlertService:
         self.engine, self.store, self.dispatcher = engine, store, dispatcher
         self._lock = threading.Lock()
         self.delivery_log: deque = deque(maxlen=200)
-
     @staticmethod
     def from_config(cfg: dict, env: Mapping[str, str] | None = None, persist: bool = True) -> "AlertService":
         a = cfg["alerts"]
