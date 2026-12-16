@@ -12,7 +12,6 @@ from src.alerts.notifiers import NotifierDispatcher, build_dispatcher
 from src.alerts.store import AlertStore
 from src.config import PROJECT_ROOT
 from src.prediction.risk import RiskAssessment
-
 logger = logging.getLogger(__name__)
 class AlertService:
     def __init__(self, engine: AlertEngine, store: AlertStore, dispatcher: NotifierDispatcher):
