@@ -1,16 +1,4 @@
-"""Notification channels. Each is isolated: one failing channel never blocks the others or the engine.
 
-Configuration = config['alerts']['notifiers'] (enabled flag, minimum severity) + environment variables
-(destinations and credentials; never stored in code or config):
-
-  webhook : ALERT_WEBHOOK_URL (http/https), optional ALERT_WEBHOOK_TOKEN (sent as a Bearer token)
-  email   : SMTP_HOST, ALERT_EMAIL_TO (comma separated), ALERT_EMAIL_FROM (default SMTP_USER),
-            optional SMTP_PORT (587), SMTP_USER, SMTP_PASSWORD
-  log     : always available
-
-Security: credentials are never logged (they are masked in any error text), only the host of a webhook
-URL is logged, and SMTP credentials are never sent over a connection that did not upgrade to TLS.
-"""
 from __future__ import annotations
 
 import json
