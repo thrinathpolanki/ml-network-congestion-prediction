@@ -1,16 +1,4 @@
-"""Alert engine: risk assessments -> a small number of meaningful operator alerts.
 
-State machine per site (all decisions use the PREDICTION's timestamp, so history can be replayed):
-
-  CLEAR --(confirm_steps consecutive risky predictions; CRITICAL may bypass)--> ACTIVE(severity)   [RAISED]
-  ACTIVE --higher severity (and not already notified within the cooldown)-------> ACTIVE(higher)   [ESCALATED]
-  ACTIVE --same severity for >= cooldown---------------------------------------> (still ACTIVE)     [REMINDER]
-  ACTIVE --lower but risky-----------------------------------------------------> ACTIVE(lower)     [silent, or DEESCALATED]
-  ACTIVE --recovery_steps consecutive LOW predictions--------------------------> CLEAR             [RECOVERED, INFO]
-
-Anti-spam mechanisms: debounce (confirm_steps), cooldown + per-severity notification memory,
-duplicate/out-of-order input suppression, recovery hysteresis, re-arm hold-off after recovery.
-"""
 from __future__ import annotations
 
 import logging
