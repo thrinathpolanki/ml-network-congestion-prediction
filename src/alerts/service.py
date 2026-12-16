@@ -39,7 +39,6 @@ class AlertService:
         for a in alerts:                                  # delivery outside the lock: slow channels must not block others
             self.delivery_log.append({"alert_id": a.alert_id, "result": self.dispatcher.dispatch(a)})
         return alerts
-
     def handle_many(self, assessments: list[RiskAssessment]) -> list[Alert]:
         out: list[Alert] = []
         for a in sorted(assessments, key=lambda x: x.prediction_time):
