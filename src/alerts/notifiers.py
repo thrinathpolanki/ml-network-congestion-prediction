@@ -17,7 +17,6 @@ class Notifier:
     name = "notifier"
     min_severity = "INFO"
     secrets: tuple[str, ...] = ()
-
     def wants(self, alert: Alert) -> bool:
         return RANK[alert.severity] >= RANK[self.min_severity]
 
