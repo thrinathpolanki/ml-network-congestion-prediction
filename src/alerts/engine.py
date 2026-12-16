@@ -14,7 +14,6 @@ RANK = {s: i for i, s in enumerate(SEVERITIES)}
 KINDS = ["RAISED", "ESCALATED", "REMINDER", "DEESCALATED", "RECOVERED"]
 PLACEHOLDERS = {"severity", "phrase", "site_id", "horizon_minutes", "probability_pct", "duration_minutes", "peak_severity", "location"}
 
-
 @dataclass
 class Alert:
     alert_id: str
