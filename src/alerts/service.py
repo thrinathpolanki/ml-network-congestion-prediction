@@ -51,7 +51,6 @@ class AlertService:
         with self._lock:
             Path(path).parent.mkdir(parents=True, exist_ok=True)
             Path(path).write_text(json.dumps(self.engine.export_state(), indent=2))
-
     def load_state(self, path: str | Path) -> bool:
         p = Path(path)
         if not p.exists():
