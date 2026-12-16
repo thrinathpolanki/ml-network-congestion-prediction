@@ -1,4 +1,3 @@
-"""In-memory alert history (ring buffer) with optional append-only JSONL persistence."""
 from __future__ import annotations
 
 import json
