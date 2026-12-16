@@ -16,7 +16,6 @@ from src.prediction.risk import RiskAssessment
 
 logger = logging.getLogger(__name__)
 
-
 class AlertService:
     def __init__(self, engine: AlertEngine, store: AlertStore, dispatcher: NotifierDispatcher):
         self.engine, self.store, self.dispatcher = engine, store, dispatcher
