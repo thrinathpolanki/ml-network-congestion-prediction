@@ -41,7 +41,6 @@ class AlertService:
         for a in sorted(assessments, key=lambda x: x.prediction_time):
             out.extend(self.handle(a))
         return out
-
     def status(self) -> dict:
         with self._lock:
             return {"active_sites": self.engine.active_sites(), "suppressed": dict(self.engine.suppressed),
