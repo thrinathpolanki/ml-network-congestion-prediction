@@ -21,7 +21,6 @@ class Notifier:
     def send(self, alert: Alert) -> None:  # pragma: no cover - interface
         raise NotImplementedError
 
-
 class LogNotifier(Notifier):
     name = "log"
 
